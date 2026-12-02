@@ -70,6 +70,12 @@ FOLBench Score = (w1*PAAS + w2*QSS + w3*VBC + w4*CLE + w5*TED + w6*HS)
 
 By default, all metrics have equal weight (0.16) but are customizable.
 
+## Paper and Model for NL-FOL translation
+
+Paper: https://arxiv.org/html/2611.38479v1
+
+HuggingFace Model: https://huggingface.co/gosuddin/Phi-3.5-mini-instruct-sft-nl2fol2_merged_AWQ_INT4
+
 ## Citation
 
 If you use **FOLBench** in your research, evaluations, or projects, please cite it using the following BibTeX entry:
