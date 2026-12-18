@@ -1,5 +1,10 @@
 # FOLBench: A Logic-Grounded Evaluation Suite for Evaluating Open-Ended Responses using Graph-Based Semantic Metrics on First-Order Logic form of Natural Language
 
+[![arXiv](https://img.shields.io/badge/arXiv-2611.38479-b31b1b.svg)](https://arxiv.org/abs/2611.38479)
+[![PyPI version](https://img.shields.io/pypi/v/folbench.svg)](https://pypi.org/project/folbench/)
+[![Downloads](https://static.pepy.tech/badge/folbench)](https://pepy.tech/project/folbench)
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+
 FOLBench is an evaluation suite for assessing the quality of Logical Coherence and Correctness by feeding First-Order Logic (FOL) of the corresponding Natural Language. It provides a deterministic, reproducible, and multi-faceted framework for measuring how well logically aligned are they in graph structures.
 
 ## 🎯 Key Features
